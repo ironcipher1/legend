@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Friend-Star | Phones & Accessories</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <a class="brand" href="#" aria-label="Friend-Star home">
+            <span class="brand-mark">FS</span>
+            <span>Friend-Star</span>
+        </a>
+
+        <nav class="nav-links" aria-label="Main navigation">
+            <a class="active" href="#">Home</a>
+            <a href="#phones">Phones</a>
+            <a href="#accessories">Accessories</a>
+            <a href="#deals">Deals</a>
+        </nav>
+
+        <div class="header-actions">
+            <button class="icon-button" type="button" aria-label="Search">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="m16 16 4 4"></path></svg>
+            </button>
+            <button class="icon-button cart-button" type="button" aria-label="Shopping cart">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.4 10.2a2 2 0 0 0 2 1.6h7.8a2 2 0 0 0 2-1.6L21 8H7"></path><circle cx="9" cy="20" r="1"></circle><circle cx="18" cy="20" r="1"></circle></svg>
+                <span class="cart-count">0</span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <p class="eyebrow">NEW COLLECTION 2026</p>
+                <h1>Phone feels<br><span>like a friend.</span></h1>
+                <p class="hero-copy">Discover the latest smartphones with incredible cameras, all-day batteries, and designs made to stand out.</p>
+                <a class="primary-button" href="#phones">Shop now <span>&rarr;</span></a>
+            </div>
+            <div class="hero-art" aria-label="Featured smartphone">
+                <div class="orb orb-one"></div>
+                <div class="orb orb-two"></div>
+                <div class="phone phone-back"></div>
+                <div class="phone phone-front">
+                    <div class="phone-camera">
+                        <i></i><i></i><i></i>
+                    </div>
+                </div>
+                <div class="phone-shadow"></div>
+            </div>
+        </section>
+
+        <section class="benefits" aria-label="Store benefits">
+            <article>
+                <span class="benefit-icon">01</span>
+                <div><strong>Free delivery</strong><small>On orders over $200</small></div>
+            </article>
+            <article>
+                <span class="benefit-icon">02</span>
+                <div><strong>Secure payment</strong><small>100% protected checkout</small></div>
+            </article>
+            <article>
+                <span class="benefit-icon">03</span>
+                <div><strong>One-year warranty</strong><small>Quality guaranteed</small></div>
+            </article>
+        </section>
+
+        <section class="products-section" id="phones">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">TRENDING NOW</p>
+                    <h2>Popular phones</h2>
+                </div>
+                <div class="filters" aria-label="Product filters">
+                    <button class="filter active" type="button" data-filter="all">All</button>
+                    <button class="filter" type="button" data-filter="apple">Apple</button>
+                    <button class="filter" type="button" data-filter="android">Android</button>
+                </div>
+            </div>
+
+            <div class="product-grid">
+                <article class="product-card" data-category="apple">
+                    <span class="product-badge">New</span>
+                    <button class="heart" type="button" aria-label="Add iPhone 16 Pro to favorites">&hearts;</button>
+                    <div class="product-image iphone-pro">
+                        <div class="mini-phone"><i></i><i></i><i></i></div>
+                    </div>
+                    <div class="product-info">
+                        <p>Apple</p>
+                        <h3>iPhone 16 Pro</h3>
+                        <div class="product-bottom">
+                            <strong>$1,099</strong>
+                            <button class="add-button" type="button" aria-label="Add iPhone 16 Pro to cart">+</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card" data-category="android">
+                    <span class="product-badge sale">-12%</span>
+                    <button class="heart" type="button" aria-label="Add Galaxy S25 to favorites">&hearts;</button>
+                    <div class="product-image galaxy">
+                        <div class="mini-phone"><i></i><i></i><i></i></div>
+                    </div>
+                    <div class="product-info">
+                        <p>Samsung</p>
+                        <h3>Galaxy S25</h3>
+                        <div class="product-bottom">
+                            <strong>$799</strong>
+                            <button class="add-button" type="button" aria-label="Add Galaxy S25 to cart">+</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card" data-category="android">
+                    <button class="heart" type="button" aria-label="Add Pixel 9 Pro to favorites">&hearts;</button>
+                    <div class="product-image pixel">
+                        <div class="mini-phone"><i></i><i></i><i></i></div>
+                    </div>
+                    <div class="product-info">
+                        <p>Google</p>
+                        <h3>Pixel 9 Pro</h3>
+                        <div class="product-bottom">
+                            <strong>$899</strong>
+                            <button class="add-button" type="button" aria-label="Add Pixel 9 Pro to cart">+</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card" data-category="android">
+                    <span class="product-badge">New</span>
+                    <button class="heart" type="button" aria-label="Add Nothing Phone 3 to favorites">&hearts;</button>
+                    <div class="product-image nothing">
+                        <div class="mini-phone transparent"><i></i><i></i><i></i></div>
+                    </div>
+                    <div class="product-info">
+                        <p>Nothing</p>
+                        <h3>Phone (3)</h3>
+                        <div class="product-bottom">
+                            <strong>$749</strong>
+                            <button class="add-button" type="button" aria-label="Add Nothing Phone 3 to cart">+</button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        const cartCount = document.querySelector('.cart-count');
+        let count = 0;
+
+        document.querySelectorAll('.add-button').forEach((button) => {
+            button.addEventListener('click', () => {
+                count += 1;
+                cartCount.textContent = count;
+                button.textContent = '✓';
+                button.classList.add('added');
+                setTimeout(() => {
+                    button.textContent = '+';
+                    button.classList.remove('added');
+                }, 900);
+            });
+        });
+
+        document.querySelectorAll('.heart').forEach((heart) => {
+            heart.addEventListener('click', () => heart.classList.toggle('liked'));
+        });
+
+        document.querySelectorAll('.filter').forEach((filter) => {
+            filter.addEventListener('click', () => {
+                document.querySelector('.filter.active')?.classList.remove('active');
+                filter.classList.add('active');
+                const category = filter.dataset.filter;
+                document.querySelectorAll('.product-card').forEach((card) => {
+                    card.hidden = category !== 'all' && card.dataset.category !== category;
+                });
+            });
+        });
+    </script>
+</body>
+</html>
